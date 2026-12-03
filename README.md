@@ -1,2 +1,2 @@
-# Minispielkonsole
-Es soll eine Minispielkonsole mit zwei Controllern entwickelt werden. Auf dieser Spielkonsole soll einen Spiel laufen, bei dem zwei Spieler gegeneinander antreten.
+In der ZIP-Datei befinden sich jegliche Schaltpläne sowie Ansichten.
+Um diese zu öffnen muss sie in EASY-EDA oder einem ähnlichen Programm geöffnet werden.
